@@ -1,0 +1,23 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Current File",     // 普通のPython実行
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",               // 開いているファイルを実行
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Debug Streamlit App",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "streamlit",
+            "args": [
+                "run",
+                "${file}"
+            ],
+            "console": "integratedTerminal"
+        }
+    ]
+}
